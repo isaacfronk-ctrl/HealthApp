@@ -1,0 +1,42 @@
+LIFTLOG V4 — START HERE
+
+WHAT IS NEW
+- Separate lifting and throws-practice trackers.
+- Throws are logged attempt by attempt instead of as gym sets and reps.
+- Discus, shot put, hammer, and weight-throw practices with 4–8 attempt blocks, completion markers, marks, fouls, and quality notes.
+- Personalized training modes: Off-Season, In-Season, Work / Construction, and Exam Week.
+- Indoor and Outdoor plans.
+- A weekly coach that follows your preferred schedule: no lifting Monday or Wednesday, bench Tuesday, lower body Thursday, throws Friday and Saturday, and a flexible Sunday session.
+- Daily readiness check using sleep, energy, soreness, stress, work/class hours, time available, desserts/sugary snacks, and alcohol intake.
+- Alcohol is used only as a negative recovery signal; the app never recommends drinking.
+- Heavy Homework / Short Time and Didn't Get To It buttons automatically condense or rearrange the plan without stacking hard sessions.
+- Easy, Medium, Heavy, Struggle, and Fail replace RPE.
+- Automatic next-set and next-workout weight suggestions after enough workout history is recorded.
+- Seasonal fueling guidance with practical work-cooler, practice-day, meet-day, and exam-week suggestions.
+- Goals tracker for lifts, throws, bodyweight, consistency, recovery, and school.
+- Hammer Throw and Weight Throw exercise libraries and practice plans.
+- All V3 exercises, routines, history, PRs, charts, rest timer, themes, and backups remain.
+
+UPDATE YOUR GITHUB REPOSITORY
+1. In the current LiftLog app, open Settings and export a full backup first.
+2. Unzip LiftLog V4 on your laptop.
+3. Open your GitHub liftlog repository.
+4. Choose Add file > Upload files.
+5. Drag every file from INSIDE the unzipped folder into GitHub.
+6. Commit directly to the main branch.
+7. Wait for Actions / Pages to finish deploying.
+8. Open the published site in Safari and refresh it.
+9. If V3 still appears, close the Home Screen app, refresh the site in Safari, and reopen it. Removing and re-adding the Home Screen icon may be needed only if Safari keeps an old cached version.
+
+YOUR DATA
+V4 uses the same browser-storage database as V2 and V3, so existing workouts should remain when the GitHub Pages address stays the same. Exporting a backup first is still strongly recommended.
+
+USING THE COACH
+1. Open Coach.
+2. Select the current training mode and Indoor or Outdoor.
+3. Enter today's sleep, energy, soreness, stress, work/class hours, and available time.
+4. Tap Calculate Readiness & Build My Day.
+5. Start the recommended session, use Heavy Homework / Short Time to condense it, or mark Didn't Get To It so the week can be adjusted.
+
+THROWS PRACTICES
+Start a throws plan from Coach or Plans. Complete each attempt, add a mark when useful, and choose Smooth, Good, Forced, or Miss. The preset attempt ranges are based on your usual practice structure: standing/power throws, South Africans or turn drills, and full throws, generally 4–8 quality attempts per block.

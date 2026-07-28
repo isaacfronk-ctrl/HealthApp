@@ -1,0 +1,13 @@
+LiftLog V4.0.0
+Adaptive lifting and throws-practice coach
+
+Core validation completed:
+- JavaScript syntax
+- CSS parsing
+- HTML duplicate-ID check
+- Exercise/template integrity
+- Readiness calculation
+- Lift session creation and saving
+- Throws-practice creation and saving
+- Difficulty-based set completion
+- ZIP integrity
